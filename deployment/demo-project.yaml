@@ -1,0 +1,11 @@
+apiVersion: argoproj.io/v1alpha1
+kind: AppProject
+metadata:
+  name: if-demo
+  namespace: argocd
+spec:
+  sourceRepos:
+    - https://github.com/BiankaS99/argocd-test.git # Change to your own Repo
+  destinations:
+    - namespace: dev
+      server: https://kubernetes.default.svc
